@@ -1,0 +1,97 @@
+.App {
+  text-align: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Calculator Container Box */
+.calculator-box {
+  display: inline-block;
+  padding: 20px;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 1.5),
+              14px 14px 20px rgba(0, 0, 0, 0.8);
+}
+
+/* Display Section */
+.display {
+  margin-bottom: 20px;
+}
+
+.display input {
+  width: 260px;
+  height: 50px;
+  font-size: 22px;
+  text-align: right;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 10px;
+  padding: 0 15px;
+  background: #ffffff;
+  box-shadow: inset 2px 2px 5px #d1d1d6, inset -2px -2px 5px #ffffff;
+}
+
+/* Result inside box */
+.result {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  min-height: 28px;
+  background: #f4f4f9;
+  border-radius: 8px;
+  padding: 8px;
+  text-align: right;
+  box-shadow: inset 2px 2px 5px #d1d1d6, inset -2px -2px 5px #ffffff;
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 65px);
+  gap: 12px;
+  justify-content: center;
+}
+
+/* Calculator Buttons */
+button {
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  background: #61dafb;
+  color: #222;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15),
+              -2px -2px 5px rgba(255, 255, 255, 0.8);
+}
+
+button:hover {
+  background: #21a1f1;
+  transform: scale(1.05);
+  color: #fff;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Special Clear Button */
+button.clear {
+  grid-column: span 4;
+  background: #ff4c4c;
+  color: #fff;
+}
+
+button.clear:hover {
+  background: #e60000;
+}
